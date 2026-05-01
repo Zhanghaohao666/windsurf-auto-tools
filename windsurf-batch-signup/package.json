@@ -1,0 +1,14 @@
+{
+  "name": "windsurf-batch-signup",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node signup.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "xlsx": "^0.18.5"
+  }
+}

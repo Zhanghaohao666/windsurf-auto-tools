@@ -1,0 +1,5 @@
+node_modules/
+.browser-profile/
+.chrome-profile/
+*.xlsx
+package-lock.json
